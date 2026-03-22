@@ -5,8 +5,9 @@ This project provides an analysis of a professional survey conducted among **630
 The survey explores job roles, salaries, favorite programming languages, demographics, and work-life satisfaction in the data industry.  
 
 The results highlight industry trends, skill preferences, and challenges faced by professionals in entering and growing within the data field.  
-
+ Dashboard Link: ( https://app.powerbi.com/links/qLuh7m4bsP?ctid=2c5bdaf4-8ff2-4bd9-bd54-7c50ab219590&pbi_source=linkShare )
 ---
+<img width="1419" height="798" alt="image" src="https://github.com/user-attachments/assets/e6415983-0d2f-4bfa-9a92-df955bdf93cc" />
 
 ## ✨ Key Insights
 - **Survey Respondents**: 630 participants  
